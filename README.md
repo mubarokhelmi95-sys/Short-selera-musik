@@ -9,3 +9,5 @@ dari intro ke video utama wajib menggunakan transisi geser samping dengan cepat 
 ketika ada narasi absurd atau kocak selalu memakai sound efek FAHH
 jangan terlalu ramai tulisan cukup subtitle aja untuk membuat visual menarik tambahkan efek atau motion graphics lain.
 setiap intro harus sama dengan referensi jika ada 2 atau 5 atau lebih dari satu maka efek muncul satu satu sesuai urutan tapi cepat durasi hook tetep 3 detik dan wajib menggunakan efek whoosh pas muncul orang atau karakter.
+sound efek dan video meme soundnya kecil jangan ganggu VO suara VO wajib di gedein dikit biar kedengeran.
+
