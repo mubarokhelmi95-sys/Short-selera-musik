@@ -7,3 +7,4 @@ tambahkan atau selipkan meme beberapa detik untuk visual agar videonya menarik
 jangan menggunakan sound efek lebih dari satu kali dalam pengeditan satu video. sound efek hanya pake 1 jenis jadi pake sound efek yang lain dalam satu video pilih sesuai kebutuhan banyak efek boleh tapi harus beragam jangan 1 sound dipakai ulang atau 2x.
 dari intro ke video utama wajib menggunakan transisi geser samping dengan cepat memakai sound edek whoosh
 ketika ada narasi absurd atau kocak selalu memakai sound efek FAHH
+jangan terlalu ramai tulisan cukup subtitle aja untuk membuat visual menarik tambahkan efek atau motion graphics lain.
