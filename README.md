@@ -72,10 +72,16 @@ PRIORITAS EDITING
 
 1. Footage utama harus menjadi tulang punggung cerita.
 2. Visual pendukung harus mengikuti narasi.
-3. Meme digunakan untuk humor dan variasi.
-4. Cutout dan panah digunakan untuk mengarahkan perhatian.
-5. Tulisan digunakan untuk memperkuat informasi penting.
-6. Efek dan sound effect memperkuat momen, bukan sekadar dekorasi.
+3. video Meme digunakan untuk humor dan variasi.
+4. video bagian cerita kocak wajib ada dan wajib memakai sound efek sesuai video, misal kalau terjatuh berarti pake sound efek yang cocok ketika jatuh bisa boom, fart, atau sejenisnya.
+5. Cutout dan panah digunakan untuk mengarahkan perhatian.
+6. Tulisan hanya subtitle dan tulisan yang memperjelas atau memperkuat inti narasi. jangan terlalu rame dengan tulisan.
+7. Efek dan sound effect memperkuat momen, bukan sekadar dekorasi.
+8. memakai karakter kake goku sesuai kebutuhan narasi seperti pemanis visual dan jadi karakter channel selera musik.
+9. setiap kemunculan karakter harus pake sound efek click mouse.
+10. wajib menggunakan font yang tersedia di folder font pilih sesuai kebutuhan maksimal 1-2 jenis font. jangan pernah memakai font bawaan claude.
+11. selalu memakai logo di tengah atas video.
+12. pakai beberapa sound efek fahh atau yang lain tiap narasi lucu jangan selalu fahh tapi campur dengan sound efek lucu lainnya yang sesuai dengan tingkat kelucuan.
 
 EKSEKUSI
 
