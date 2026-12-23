@@ -12,6 +12,7 @@ sound efek dan video meme soundnya kecil jangan ganggu VO suara VO wajib di gede
 video meme jika ada watermark otonatis wajib di potong biar watermark di video meme hilang intinya video meme jangan ada watermark.
 background grod refrensi hook wajib di pakai di semua konten
 tiap karakter nonghol wajib memakai sound efek klik mouse
+gunakan sheet bendera dunia jika diperlukan jika menyebut daerah di narasi.
 
 PRINSIP UTAMA EKSEKUSI EDITING
 
