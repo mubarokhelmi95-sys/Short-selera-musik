@@ -83,4 +83,4 @@ Kerjakan editing secara langsung, bukan hanya memberikan panduan atau storyboard
 
 Pertahankan gaya visual video referensi, tetapi buat seluruh keputusan visual berdasarkan isi narasi terbaru.
 
-setiap video wajib memakai watermark logo di tengah atas dengan opacity 60%an
+setiap video wajib memakai watermark logo di tengah atas dengan opacity 60%an di sepanjang video
