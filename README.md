@@ -31,6 +31,8 @@ Terapkan struktur editannya seperti ini:
 
 - memperlihatkan bagian terbaik video asli durasi 3 detikan (untuk mempertahankan audiens)
 
+- video bagian cerita kocak masukan ketika pembacaan narasi sesuai konteks narasi misal ketika membacakan cerita dikejar polisi maka cari video bagian cerita kocak yang sedang dikejar polisi di folder video bagian cerita sesuai narasi. seperti footage jadi VO tetap lanjut cuman adegannya memakai video di folder video bagian cerita kocak
+
 - cerita (narasi cerita) contoh narasi: Ternyata ini konsepnya Ilustrasonico, dari Argentina. Sejak sekitar dua ribu lima, mereka gambar sambil ngeband. Coretannya ikut jadi irama. Yang digambar kali ini Charly Garcia, musisi legendaris Argentina.
 
 - memperlihatkan keseluruhan video utama.
