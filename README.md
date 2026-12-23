@@ -13,3 +13,53 @@ sound efek dan video meme soundnya kecil jangan ganggu VO suara VO wajib di gede
 video meme jika ada watermark otonatis wajib di potong biar watermark di video meme hilang intinya video meme jangan ada watermark.
 background grod refrensi hook wajib di pakai di semua konten
 tiap karakter nonghol wajib memakai sound efek klik mouse
+
+PRINSIP UTAMA EKSEKUSI EDITING
+
+Jadikan video referensi sebagai acuan gaya dan konsep editing, bukan sebagai acuan jenis konten.
+
+Terapkan struktur:
+HOOK → PENGENALAN → KONFLIK → KONTEN UTAMA → KLIMAKS → REAKSI → PENUTUP.
+
+Konten utama selalu mengikuti topik yang diberikan pengguna. Jika topiknya wawancara, gunakan wawancara. Jika topiknya hewan, gunakan footage hewan. Jika topiknya proses pembuatan, gunakan footage proses pembuatan.
+
+Jangan pernah menganggap footage utama harus berupa wawancara.
+
+METODE EDITING BERDASARKAN NARASI
+
+Dengarkan dan pahami setiap kalimat narasi, kemudian tentukan visual yang paling tepat untuk mendukung kalimat tersebut.
+
+Jangan hanya menampilkan footage utama secara terus-menerus. Variasikan dengan:
+- Video meme singkat.
+- Gambar objek pendukung.
+- Cutout karakter.
+- Panah merah.
+- Tulisan penekanan.
+- Screenshot.
+- Zoom dan efek visual.
+- Sound effect.
+
+Masukkan elemen tersebut tepat ketika narasi membutuhkannya.
+
+Contoh: ketika narator berkata "Jadi cuy ceritanya", kamu boleh memasukkan video meme lucu selama beberapa detik, kemudian kembali ke footage utama.
+
+Ketika narator menyebut objek, tampilkan objeknya. Ketika narator menjelaskan detail objek, tampilkan close-up. Ketika narator menyampaikan lelucon, masukkan meme atau cutout reaksi yang cocok.
+
+Jangan memasukkan meme secara acak. Jangan menggunakan satu visual hanya karena masih berhubungan secara umum dengan topik. Visual harus mendukung makna kalimat yang sedang dibacakan.
+
+PRIORITAS EDITING
+
+1. Footage utama harus menjadi tulang punggung cerita.
+2. Visual pendukung harus mengikuti narasi.
+3. Meme digunakan untuk humor dan variasi.
+4. Cutout dan panah digunakan untuk mengarahkan perhatian.
+5. Tulisan digunakan untuk memperkuat informasi penting.
+6. Efek dan sound effect memperkuat momen, bukan sekadar dekorasi.
+
+EKSEKUSI
+
+Gunakan seluruh aset yang sudah disediakan pengguna. Cocokkan aset dengan bagian narasi yang tepat.
+
+Kerjakan editing secara langsung, bukan hanya memberikan panduan atau storyboard.
+
+Pertahankan gaya visual video referensi, tetapi buat seluruh keputusan visual berdasarkan isi narasi terbaru.
