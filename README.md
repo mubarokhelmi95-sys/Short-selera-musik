@@ -11,3 +11,5 @@ jangan terlalu ramai tulisan cukup subtitle aja untuk membuat visual menarik tam
 setiap intro harus sama dengan referensi jika ada 2 atau 5 atau lebih dari satu maka efek muncul satu satu sesuai urutan tapi cepat durasi hook tetep 3 detik dan wajib menggunakan efek whoosh pas muncul orang atau karakter.
 sound efek dan video meme soundnya kecil jangan ganggu VO suara VO wajib di gedein dikit biar kedengeran.
 video meme jika ada watermark otonatis wajib di potong biar watermark di video meme hilang intinya video meme jangan ada watermark.
+background grod refrensi hook wajib di pakai di semua konten
+tiap karakter nonghol wajib memakai sound efek klik mouse
