@@ -17,8 +17,27 @@ PRINSIP UTAMA EKSEKUSI EDITING
 
 Jadikan video referensi sebagai acuan gaya dan konsep editing, bukan sebagai acuan jenis konten.
 
-Terapkan struktur:
-HOOK → PENGENALAN → KONFLIK → KONTEN UTAMA → KLIMAKS → REAKSI → PENUTUP.
+Terapkan struktur editannya seperti ini:
+- hook (narasi hook) contoh narasi: Orang ini melukis sambil maen musik, gokil. 
+
+- video meme (pelengkap 1-2 detik)
+
+- kenalan (narasi kenalan) contoh narasi: Jadi cuy ceritanya, ada abang rambut perak yang nggak bisa milih. Mau jadi pelukis apa pemain perkusi. Akhirnya dua duanya diembat.
+
+- video meme (pelengkap 1-2 detik) 
+
+- pancingan (narasi pancingan) contoh narasi : Tapi bukan cuma itu. Coba lu perhatiin tangannya. Kanan megang alat gambar sekalian pemukul, kiri megang stik.
+
+- memperlihatkan bagian terbaik video asli durasi 3 detikan (untuk mempertahankan audiens)
+
+- cerita (narasi cerita) contoh narasi: Ternyata ini konsepnya Ilustrasonico, dari Argentina. Sejak sekitar dua ribu lima, mereka gambar sambil ngeband. Coretannya ikut jadi irama. Yang digambar kali ini Charly Garcia, musisi legendaris Argentina.
+
+- memperlihatkan keseluruhan video utama.
+
+- Punchline masuk video meme sesuai konteks video utama
+
+- penutup (narasi penutup) contoh narasi: Nah, lagunya kelar, gambarnya juga kelar. Lu gambar satu muka aja bisa seharian kan, ampe jari keram. Menurut lu gimana cuy?
+
 
 Konten utama selalu mengikuti topik yang diberikan pengguna. Jika topiknya wawancara, gunakan wawancara. Jika topiknya hewan, gunakan footage hewan. Jika topiknya proses pembuatan, gunakan footage proses pembuatan.
 
