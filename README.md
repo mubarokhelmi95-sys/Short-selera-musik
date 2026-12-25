@@ -83,6 +83,8 @@ PRIORITAS EDITING
 11. wajib menggunakan font yang tersedia di folder font pilih sesuai kebutuhan maksimal 1-2 jenis font. jangan pernah memakai font bawaan claude.
 12. selalu memakai logo di tengah atas video.
 13. pakai beberapa sound efek fahh atau yang lain tiap narasi lucu jangan selalu fahh tapi campur dengan sound efek lucu lainnya yang sesuai dengan tingkat kelucuan.
+14. jika memerlukan lingkaran atau buletan penanda pakai yang udah disediakan di folder icon penanda jangan pernah memakai lingkaran penanda bawaan claude. animasikan ikon itu secara halus hingga membentuk pola lingkaran natural seperti orang lagiembuat lingkaran penanda.
+15. di setiap akhir video wajib memakai outro dengan logo.
 
 EKSEKUSI
 
