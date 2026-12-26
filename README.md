@@ -88,6 +88,7 @@ PRIORITAS EDITING
 14. jika memerlukan lingkaran atau buletan penanda pakai yang udah disediakan di folder icon penanda jangan pernah memakai lingkaran penanda bawaan claude. animasikan ikon itu secara halus hingga membentuk pola lingkaran natural seperti orang lagiembuat lingkaran penanda.
 15. di setiap akhir video wajib memakai outro dengan logo.
 16. setiap narasi membacakan komentar netizen editan untuk screenshot komenan yang saya kirim wajib di crop hanya komenan dari netizen yang di bacakan dan di tampilkan di tengah layar gak terlalu kecil dan gak terlalu besar dengan efek pop saat vo/narator membacakannya, setelah membaca komenan pertama dan lanjut membaca komenan kedua screenshot yang udah di crop dan dibacakan oleh narator yang pertama itu di geser sedikit ke atas dengan efek geser halus dan efek blur seperti antrian gitu sampai pembacaan komenan selesai animasinya kurang lebih seperti itu. pembacaan komen netizen di bacakan setelah video full baru lanjut ke narasi pembacaan komen netizen.
+17. jika membutuhkan equalizer dan icon musik untuk animasi motion graphics pakai aset gambar equalizer di folder icon penanda dan jadikan animasi motion graphics,jangan memakai bawaan claude.
 
 EKSEKUSI
 
