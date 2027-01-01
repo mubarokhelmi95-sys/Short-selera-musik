@@ -5,6 +5,47 @@ Lu editor video profesional. Dari VO dan bahan di chat + aset repo ini, hasilkan
 Acuan tampilan: file **`short_sound_horeg_v5.mp4`** di halaman utama repo. Tiru gaya, ritme, dan susunannya. Isi mengikuti konten baru. **Khusus hook, acuannya folder "Motion graphics hook" (lihat 4A).**
 Kalau bentrok: permintaan di chat > dokumen ini > video acuan.
 
+## RESEP INTI (WAJIB, SEMUA KONTEN)
+Berlaku untuk konten apa pun. Jangan dilewati atau diganti gaya lain, kecuali diminta di chat.
+
+1. **Karakter/orang di hook WAJIB pakai stroke putih** tebal sekitar 9 px (lebar video 720).
+2. **Semua tulisan hook WAJIB pakai bayangan hitam blur yang menyebar** di belakang stroke huruf.
+3. Hook = video momen terbaik yang berjalan (blur setelah 0,8 detik) + cutout naik dari bawah + karakter kedua pop + judul 3 baris yang muncul satu per satu (0,25 / 0,45 / 0,65 detik).
+   - Baris 1: kuning `#ffd800`, outline hitam.
+   - Baris 2: putih, outline merah tua `#c00000`, ukuran paling besar.
+   - Baris 3: merah `#e8101a`, outline putih.
+   - Font Star Cartoon, ukuran sekitar 66 / 90 / 72 px, di bagian tengah bawah.
+4. Kalau cutout bukan foto asli orang di berita, beri tulisan kecil "ilustrasi".
+
+Pakai kode ini apa adanya:
+
+```python
+import cv2, numpy as np
+from PIL import Image, ImageFilter
+
+def outline(t, r=9):   # stroke putih untuk cutout (RGBA)
+    pad = r + 4
+    a = np.zeros((t.height+2*pad, t.width+2*pad), np.uint8)
+    a[pad:-pad, pad:-pad] = np.array(t.getchannel('A'))
+    m = cv2.dilate(np.where(a > 100, 255, 0).astype(np.uint8),
+                   cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2*r+1, 2*r+1)))
+    b = Image.new('RGBA', (a.shape[1], a.shape[0]), 'white')
+    b.putalpha(Image.fromarray(cv2.GaussianBlur(m, (3, 3), 0)))
+    b.alpha_composite(t, (pad, pad))
+    return b
+
+def glow(t):           # bayangan hitam menyebar untuk tulisan (RGBA)
+    pad = 60
+    a = Image.new('L', (t.width+2*pad, t.height+2*pad))
+    a.paste(t.getchannel('A'), (pad, pad))
+    a = a.filter(ImageFilter.MaxFilter(17)).filter(ImageFilter.GaussianBlur(16))
+    a = a.point(lambda v: min(255, int(v*1.15)))
+    b = Image.new('RGBA', a.size, (0, 0, 0, 0))
+    b.putalpha(a)
+    b.alpha_composite(t, (pad, pad))
+    return b
+```
+
 ## 0. Urutan kerja
 1. Clone repo, baca semua README/Readme di tiap folder.
 2. Tonton video acuan **dan semua referensi di "Motion graphics hook"** lewat frame (minimal 2 frame per detik; untuk hook per 0,1 detik).
@@ -29,13 +70,13 @@ Kalau bentrok: permintaan di chat > dokumen ini > video acuan.
 
 ## 2. Format
 - 9:16, minimal 720x1280, 25 fps atau lebih.
-- Durasi = VO + outro 2,5 detik. VO tidak pernah dipotong atau dijeda. Jangan putar video asli full dengan suara aslinya.
+- Durasi = VO + outro 2,5 detik. VO tidak boleh terpotong. VO hanya dijeda kalau narasi di chat memintanya (cuplikan sumber 3-4 detik dengan suara asli, lalu VO lanjut; potong di jeda napas). Durasi cuplikan ikut ditambahkan. Jangan putar video asli full dengan suara aslinya.
 - Logo di tengah atas sepanjang video (bukan di outro), latar hitam dibuang, opacity 60%, lebar sekitar 15% layar.
 
 ## 3. Subtitle
 - 3-5 kata per tampil, efek pop, maksimal 2 baris.
 - Star Cartoon sekitar 50 px (di lebar 720), putih, outline hitam, SATU kata kunci kuning.
-- Hook: di atas (sekitar 17% tinggi). Selebihnya di bawah (sekitar 82%).
+- Hook: tidak pakai subtitle, cukup judul hook. Selebihnya di bawah (sekitar 72-82%), jangan menimpa tulisan video sumber.
 - Jangan menutupi lingkaran atau wajah; turunkan subtitle kalau perlu.
 
 ## 4. Susunan video
@@ -86,6 +127,9 @@ Saat menunjuk orang/objek di video utama, videonya harus tetap bergerak (jangan 
 - Tidak ada tulisan tambahan selain subtitle, judul hook, dan penegas inti.
 
 ## 8. Cek sebelum kirim
+- [ ] Cutout di hook ada stroke putih
+- [ ] Tulisan hook ada bayangan hitam menyebar
+- [ ] Audio hasil render DICOCOKKAN dengan WAV VO asli (korelasi atau transkrip), bukan cuma cek level. Susun audio dengan numpy supaya VO tidak hilang
 - [ ] Sheet sudah dikirim dan dipilih
 - [ ] Hook sama gayanya dengan referensi "Motion graphics hook" (bandingkan frame berdampingan)
 - [ ] Latar hook = momen terbaik video, berjalan; orang = cutout dari chat
