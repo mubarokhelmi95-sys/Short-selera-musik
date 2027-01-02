@@ -1,3 +1,5 @@
+> **DIGANTI (2 Jan 2027):** gaya hook/intro sekarang ikut `hook_selera_musik.py` dan bagian RESEP INTI di README utama. Kalau bentrok dengan isi di bawah, yang baru menang.
+
 HOOK EDITING GUIDELINE
 
 Reference-Based Hook Editing System

@@ -2,53 +2,34 @@
 
 Lu editor video profesional. Dari VO dan bahan di chat + aset repo ini, hasilkan file MP4 jadi. Bukan saran, bukan storyboard. Anggap lu belum pernah ngobrol sama pemilik channel: semua aturan ada di sini.
 
-Acuan tampilan: file **`short_sound_horeg_v5.mp4`** di halaman utama repo. Tiru gaya, ritme, dan susunannya. Isi mengikuti konten baru. **Khusus hook, acuannya folder "Motion graphics hook" (lihat 4A).**
+Acuan tampilan: file **`short_sound_horeg_v5.mp4`** di halaman utama repo. Tiru gaya, ritme, dan susunannya. Isi mengikuti konten baru. **Khusus hook, acuannya GAYA HOOK/INTRO RESMI di RESEP INTI (`hook_selera_musik.py`).**
 Kalau bentrok: permintaan di chat > dokumen ini > video acuan.
 
 ## RESEP INTI (WAJIB, SEMUA KONTEN)
 Berlaku untuk konten apa pun. Jangan dilewati atau diganti gaya lain, kecuali diminta di chat.
 
-1. **Karakter/orang di hook WAJIB pakai stroke putih** tebal sekitar 9 px (lebar video 720).
-2. **Semua tulisan hook WAJIB pakai bayangan hitam blur yang menyebar** di belakang stroke huruf.
-3. Hook = video momen terbaik yang berjalan (blur setelah 0,8 detik) + cutout naik dari bawah + karakter kedua pop + judul 3 baris yang muncul satu per satu (0,25 / 0,45 / 0,65 detik).
-   - Baris 1: kuning `#ffd800`, outline hitam.
-   - Baris 2: putih, outline merah tua `#c00000`, ukuran paling besar.
-   - Baris 3: merah `#e8101a`, outline putih.
-   - Font Star Cartoon, ukuran sekitar 66 / 90 / 72 px, di bagian tengah bawah.
-4. Kalau cutout bukan foto asli orang di berita, beri tulisan kecil "ilustrasi".
+**GAYA HOOK/INTRO RESMI (disetujui pemilik, 2 Jan 2027). Berlaku untuk SEMUA video. Pakai `hook_selera_musik.py` apa adanya, jangan menata ulang.**
 
-Pakai kode ini apa adanya:
+1. Orang (cutout) **besar di tengah layar**: puncak kepala di y=255, wajah tepat di tengah (x=360), badan mentok bawah layar. Properti yang lebar (misal gitar) boleh terpotong sisi layar. Naik dari bawah dalam 0,4 detik.
+2. Orang WAJIB pakai stroke putih sekitar 9 px.
+3. Judul 3 baris **di badan orangnya, tengah layar**, muncul satu per satu (0,25 / 0,45 / 0,65 detik):
+   - Baris 1: kuning `#ffd800`, tinggi 92 px, y=640
+   - Baris 2: putih, tinggi 132 px (paling besar), y=758
+   - Baris 3: kuning `#ffd800`, tinggi 92 px, y=876
+   - Font **Anton** (`Font/Anton-Regular.ttf`), huruf besar, outline hitam, bayangan hitam menyebar.
+4. Latar: video momen terbaik yang berjalan, diburamkan dan digelapkan sedikit setelah 0,8 detik.
+5. **Tidak ada karakter Goku atau karakter kedua di hook.** Tidak ada subtitle di hook.
+6. Logo kecil di atas tetap ada. Kalau cutout bukan foto asli orangnya, beri tulisan kecil "ilustrasi".
 
 ```python
-import cv2, numpy as np
-from PIL import Image, ImageFilter
-
-def outline(t, r=9):   # stroke putih untuk cutout (RGBA)
-    pad = r + 4
-    a = np.zeros((t.height+2*pad, t.width+2*pad), np.uint8)
-    a[pad:-pad, pad:-pad] = np.array(t.getchannel('A'))
-    m = cv2.dilate(np.where(a > 100, 255, 0).astype(np.uint8),
-                   cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2*r+1, 2*r+1)))
-    b = Image.new('RGBA', (a.shape[1], a.shape[0]), 'white')
-    b.putalpha(Image.fromarray(cv2.GaussianBlur(m, (3, 3), 0)))
-    b.alpha_composite(t, (pad, pad))
-    return b
-
-def glow(t):           # bayangan hitam menyebar untuk tulisan (RGBA)
-    pad = 60
-    a = Image.new('L', (t.width+2*pad, t.height+2*pad))
-    a.paste(t.getchannel('A'), (pad, pad))
-    a = a.filter(ImageFilter.MaxFilter(17)).filter(ImageFilter.GaussianBlur(16))
-    a = a.point(lambda v: min(255, int(v*1.15)))
-    b = Image.new('RGBA', a.size, (0, 0, 0, 0))
-    b.putalpha(a)
-    b.alpha_composite(t, (pad, pad))
-    return b
+from hook_selera_musik import Hook
+hook = Hook(cutout_rgba, face_x, ('BARIS SATU', 'BARIS DUA', 'BARIS TIGA'))
+frame = hook.frame(frame_latar_720x1280, t)
 ```
 
 ## 0. Urutan kerja
 1. Clone repo, baca semua README/Readme di tiap folder.
-2. Tonton video acuan **dan semua referensi di "Motion graphics hook"** lewat frame (minimal 2 frame per detik; untuk hook per 0,1 detik).
+2. Tonton video acuan lewat frame (minimal 2 frame per detik). Hook sudah jadi di `hook_selera_musik.py`.
 3. Transkrip VO (contoh: sherpa-onnx whisper), tentukan waktu tiap kalimat dari jeda. Teks dari chat yang benar, bukan hasil transkrip.
 4. Buat sheet bernomor + durasi dari semua video di "Video kocak" dan "Video meme". **Kirim dan STOP, tunggu pilihan** untuk video bagian kenalan. Kalau gambar cutout orang untuk hook belum dikirim, minta sekalian di sini.
 5. Edit, render, cek frame hasil, baru kirim. Bilang jujur kalau audio tidak bisa didengar.
@@ -56,12 +37,12 @@ def glow(t):           # bayangan hitam menyebar untuk tulisan (RGBA)
 ## 1. Folder repo
 | Folder | Isi / pemakaian |
 |---|---|
-| Motion graphics hook | **referensi WAJIB gaya hook** |
+| Motion graphics hook | referensi lama; gaya hook sekarang di `hook_selera_musik.py` |
 | Motion graphics referensi video utama | gaya video |
 | Assets png | background grid, logo, cutout |
 | Karakter | kakek Goku, maskot channel |
 | Icon penanda | panah, lingkaran spidol, equalizer, not |
-| Font | Star Cartoon (utama) |
+| Font | Anton (judul hook), Star Cartoon (subtitle) |
 | Sound efek | SFX |
 | Video kocak | video kenalan |
 | Video meme | selipan reaksi |
@@ -80,9 +61,8 @@ def glow(t):           # bayangan hitam menyebar untuk tulisan (RGBA)
 - Jangan menutupi lingkaran atau wajah; turunkan subtitle kalau perlu.
 
 ## 4. Susunan video
-**A. Hook (±3 detik)** - WAJIB, berlaku untuk SEMUA jenis konten (kocak, sedih, galau, dll).
-- Gaya HARUS SAMA dengan referensi di folder "Motion graphics hook": susunan layar, posisi, gerakan, urutan muncul, dan timing. Tidak boleh dibuat versi lain. Jenis konten hanya mengubah isi (video, orang, teks), bukan gayanya.
-- Latar: video yang berjalan, diambil dari **momen terbaik** isi video konten tersebut (bukan grid, bukan gambar diam).
+**A. Hook (±3 detik)** - WAJIB, semua jenis konten.
+- Ikuti **GAYA HOOK/INTRO RESMI** di bagian RESEP INTI. Itu menang atas video di folder "Motion graphics hook".
 - Orang: pakai **gambar cutout yang dikirim pemilik channel di chat**. Jangan diganti, digambar ulang, atau diambil dari sumber lain. Kalau belum ada, minta dulu.
 
 **B. Kenalan** - geser samping cepat + whoosh ke video pilihan.
@@ -131,7 +111,7 @@ Saat menunjuk orang/objek di video utama, videonya harus tetap bergerak (jangan 
 - [ ] Tulisan hook ada bayangan hitam menyebar
 - [ ] Audio hasil render DICOCOKKAN dengan WAV VO asli (korelasi atau transkrip), bukan cuma cek level. Susun audio dengan numpy supaya VO tidak hilang
 - [ ] Sheet sudah dikirim dan dipilih
-- [ ] Hook sama gayanya dengan referensi "Motion graphics hook" (bandingkan frame berdampingan)
+- [ ] Hook pakai `hook_selera_musik.py`: orang besar di tengah, judul di badan, font Anton, tanpa Goku
 - [ ] Latar hook = momen terbaik video, berjalan; orang = cutout dari chat
 - [ ] VO utuh, subtitle pas waktunya dan sesuai teks
 - [ ] Ganti visual tiap 1-3 detik
